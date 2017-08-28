@@ -9,8 +9,8 @@
   - npm install --save @ionic-native/file-trnasfer
   - npm install --save @ionic-native/file-path
 3. app.module.ts 수정
-  import { Camera } from '@ionic-native/camera';
-  import { File } from '@ionic-native/file';
-  import { FileTransfer } from '@ionic-native/file-transfer';
-  import { FilePath } from '@ionic-native/file-path';
+  - import { Camera } from '@ionic-native/camera';
+  - import { File } from '@ionic-native/file';
+  - import { FileTransfer } from '@ionic-native/file-transfer';
+  - import { FilePath } from '@ionic-native/file-path';
  
