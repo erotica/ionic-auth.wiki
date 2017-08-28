@@ -3,7 +3,7 @@
   - ionic cordova plugin add cordova-plugin-file
   - ionic cordova plugin add cordova-plugin-file-transfer
   - ionic cordova plugin add cordova-plugin-filepath
-2. package.json updated by below command 
+2. package.json 변경됨
   - npm install --save @ionic-native/camera
   - npm install --save @ionic-native/file
   - npm install --save @ionic-native/file-trnasfer
