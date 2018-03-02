@@ -9,6 +9,7 @@
                  크립트와 비슷하다. 구글이 만들었던 AtScript도 있었지만 망하고 이미 기존의 Javascript로 트랜스 컴파일링 되는
                  TypeScript 언어를 마이크로소프트에서 개발하고 있었기 때문에, 구글측에서도 TypeScript를 선정했다고 한다. 
   - webPack, SASS
+  - Cordova :  http://ddongkang.tistory.com/150
 3. 소스 구성
 4. JWT 
   
