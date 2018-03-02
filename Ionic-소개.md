@@ -4,8 +4,7 @@
 
      
 2. 관련 구성 요소
-  - Angular 2:  PA(Single Page Application)를 개발할때 사용하는 프레임워크. 양방향 데이터 바인딩을 지원하여, DOM조작에 있어 쉽고
-                간편하다. 전 버전에 비해 2배가량 빨라졌다고 한다
+  - [http://visualize.tistory.com/457?category=703034](Angular Architecture)
   - [TypeScript]( http://shlee0882.tistory.com/47)
     Typescript란?
     Javascript superset 이며, 간단히 타입이 있는 자바스크립트라고 말할 수 있습니다.
