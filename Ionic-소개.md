@@ -1,6 +1,6 @@
 1. Ionic 소개
   - [시스템 및 폴더 구조](http://mobicon.tistory.com/488) : 
-    http://jangji1.tistory.com/96
+  - [구조](http://arnoldyoo.tistory.com/21)
 
      
 2. 관련 구성 요소
