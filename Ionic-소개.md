@@ -5,6 +5,7 @@
      
 2. 관련 구성 요소
   - [Angular 2](http://meetup.toast.com/posts/98)
+  - [Angular2 구조](http://visualize.tistory.com/442)
   - [TypeScript]( http://shlee0882.tistory.com/47)
     Typescript란?
     Javascript superset 이며, 간단히 타입이 있는 자바스크립트라고 말할 수 있습니다.
