@@ -9,6 +9,7 @@
   -  [Angular Architecture 소개](http://visualize.tistory.com/457)
   - [Angular-Module](http://visualize.tistory.com/458)
    - [Angular-component](http://visualize.tistory.com/461?category=703034)
+   - [Angular-Template](http://visualize.tistory.com/460?category=703034)
   - [TypeScript]( http://shlee0882.tistory.com/47)
     Typescript란?
     Javascript superset 이며, 간단히 타입이 있는 자바스크립트라고 말할 수 있습니다.
